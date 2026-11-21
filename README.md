@@ -88,3 +88,10 @@ python3 main.py
 ```
 
 O sistema já acompanha uma base de demonstração pré-populada na pasta `data/`, contendo 2 Produtos Acabados (`PA-001`, `PA-002`), 2 Semiacabados (`SA-010`, `SA-020`), 10 Matérias-Primas (`MP-100` a `MP-304`) e 3 Centros de Trabalho (`CT-01` a `CT-03`), conforme RNF09.
+
+---
+
+## 5. LINK DO VIDEO DEMONSTRAÇÃO NO YOUTUBE
+
+🔗 **Assista à demonstração do sistema:** [Clique aqui para assistir no YouTube](https://youtu.be/zlH59i08k8c)
+```
